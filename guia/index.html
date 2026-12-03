@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <!--
-  Guia (PT) do projeto Rede INEMA. Versões: en/ e es/. Números: seção #prova (teste de 27/11/2026, verificador/teste.mjs).
+  Guia (PT) do projeto Rede ARCKHÉ AI. Versões: en/ e es/. Números: seção #prova (teste de 27/11/2026, verificador/teste.mjs).
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rede INEMA — sua empresa citada do jeito certo: página de parceiros ética</title>
-<meta name="description" content="Projeto grátis do INEMA. Membros pedem pelo INEMA.PRO e, aprovados pelo mérito do caso, ganham uma página no inema.club com a história, um caso real de IA e o link do site, por mérito, sem pagamento e sem troca de links. Como vamos implementar, as 4 regras e o conferidor de sites.">
-<meta property="og:title" content="Rede INEMA — sua empresa citada do jeito certo">
-<meta property="og:description" content="A IA indica quem é citado. Link comprado é risco. A Rede INEMA cita você. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/rede-inema/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/rede-inema/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/rede-inema/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/rede-inema/guia/es/">
+<title>Rede ARCKHÉ AI — sua empresa citada do jeito certo: página de parceiros ética</title>
+<meta name="description" content="Projeto grátis do ARCKHÉ AI. Membros pedem pelo ARCKHÉ AI.PRO e, aprovados pelo mérito do caso, ganham uma página no https://linnoff88-dev.github.io/arckhe-rede-inema com a história, um caso real de IA e o link do site, por mérito, sem pagamento e sem troca de links. Como vamos implementar, as 4 regras e o conferidor de sites.">
+<meta property="og:title" content="Rede ARCKHÉ AI — sua empresa citada do jeito certo">
+<meta property="og:description" content="A IA indica quem é citado. Link comprado é risco. A Rede ARCKHÉ AI cita você. Grátis no https://linnoff88-dev.github.io/arckhe-rede-inema, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -43,7 +44,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -55,7 +56,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -64,11 +65,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -161,7 +162,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -198,7 +199,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -280,12 +281,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -373,9 +374,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-rede-inema" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-rede-inema" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#regras">4 regras</a><a href="#importantes">Questões</a><a href="#calendario">Calendário</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
@@ -391,20 +392,20 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top">
     <h1>
-      <span class="marcao"><span class="vigia">Rede</span> <span class="esp">INEMA · parceiros da comunidade</span></span><span class="vh">: </span>
-      <span class="manchete"><span class="l">A IA indica quem é citado.</span> <span class="l">Link comprado é risco.</span> <span class="l"><em>A Rede INEMA cita você.</em></span></span>
+      <span class="marcao"><span class="vigia">Rede</span> <span class="esp">ARCKHÉ AI · parceiros da comunidade</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">A IA indica quem é citado.</span> <span class="l">Link comprado é risco.</span> <span class="l"><em>A Rede ARCKHÉ AI cita você.</em></span></span>
     </h1>
-    <p class="lead">Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? Na Rede INEMA, membros pedem pelo INEMA.PRO e, aprovados pelo mérito do caso, ganham uma página no inema.club com a própria história, um caso real e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links.</p>
+    <p class="lead">Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? Na Rede ARCKHÉ AI, membros pedem pelo ARCKHÉ AI.PRO e, aprovados pelo mérito do caso, ganham uma página no https://linnoff88-dev.github.io/arckhe-rede-inema com a própria história, um caso real e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Rede INEMA: sua empresa citada do jeito certo" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Rede ARCKHÉ AI: sua empresa citada do jeito certo" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Ver o pedido e começar
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-      <a class="btn ghost" href="https://inema.club/parceiros/" target="_blank" rel="noopener">Ver a página da Rede</a>
+      <a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/" target="_blank" rel="noopener">Ver a página da Rede</a>
     </div>
     <ul class="fatos">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e por mérito: membros pedem pelo menu Rede do INEMA.PRO. Sem contrato nem vínculo comercial.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e por mérito: membros pedem pelo menu Rede do ARCKHÉ AI.PRO. Sem contrato nem vínculo comercial.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Precisa de um site com endereço próprio e um caso real de IA no seu trabalho.</span></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Testado: o conferidor de sites acertou 8 de 8 casos simulados, de site real e de tentativa de fraude.</span></li>
     </ul>
@@ -417,7 +418,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer que a sua empresa apareça quando alguém pergunta ao Google ou a uma IA, sem cair em truque que o Google pune.</strong> A Rede INEMA é a página de parceiros do inema.club: cada membro aprovado ganha uma página escrita pela comunidade, com:</p>
+  <p class="frase"><strong>Você quer que a sua empresa apareça quando alguém pergunta ao Google ou a uma IA, sem cair em truque que o Google pune.</strong> A Rede ARCKHÉ AI é a página de parceiros do https://linnoff88-dev.github.io/arckhe-rede-inema: cada membro aprovado ganha uma página escrita pela comunidade, com:</p>
   <ul class="tres-j">
     <li><b>a sua história</b>: quem você é e o que faz, com as nossas palavras;</li>
     <li><b>um caso real de IA</b>: o que mudou no seu trabalho, com prova;</li>
@@ -448,15 +449,15 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="Como a Rede INEMA funciona: do pedido à página no ar, em seis passos" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="Como a Rede ARCKHÉ AI funciona: do pedido à página no ar, em seis passos" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Como funciona</p>
   <h2>Do pedido à página no ar, em 6 passos</h2>
   <p class="sub">É assim que vamos implementar. Cada passo tem uma proteção, para a página ajudar o parceiro e nunca parecer esquema.</p>
   <div class="passos">
     <article class="passo">
-      <header><span class="n">1</span><h3>O pedido, pelo INEMA.PRO</h3></header>
-      <div class="quem"><span class="tag">O membro</span><p>Com o cadastro em dia, abre o menu Rede do INEMA.PRO e conta quem é, o que faz, o site e um caso real de IA no trabalho.</p></div>
+      <header><span class="n">1</span><h3>O pedido, pelo ARCKHÉ AI.PRO</h3></header>
+      <div class="quem"><span class="tag">O membro</span><p>Com o cadastro em dia, abre o menu Rede do ARCKHÉ AI.PRO e conta quem é, o que faz, o site e um caso real de IA no trabalho.</p></div>
       <p class="porque"><span>Por quê</span>Ser membro só dá o direito de pedir. Quem entra é decidido pelo caso, e ninguém compra a vaga: é isso que separa a Rede de link pago.</p>
     </article>
     <article class="passo">
@@ -473,7 +474,7 @@
       <header><span class="n">4</span><h3>A conferência</h3></header>
       <div class="quem"><span class="tag vigia">O conferidor</span><p>Um programa pequeno procura o sinal e recusa endereço grátis (do tipo nome.wixsite.com), que qualquer um cria.</p></div>
       <div class="quem"><span class="tag ia">O agente</span><p>Confere se o cadastro está em dia e avalia o caso pelo mérito: é concreto, é do seu trabalho, tem prova? Quando recusa, diz a causa e como melhorar.</p></div>
-      <p class="porque"><span>Por quê</span>O programa pega a fraude óbvia; a avaliação do caso pega o resto, e o INEMA revisa no painel.</p>
+      <p class="porque"><span>Por quê</span>O programa pega a fraude óbvia; a avaliação do caso pega o resto, e o ARCKHÉ AI revisa no painel.</p>
     </article>
     <article class="passo">
       <header><span class="n">5</span><h3>O texto, aprovado por você</h3></header>
@@ -483,7 +484,7 @@
     </article>
     <article class="passo">
       <header><span class="n">6</span><h3>A página no ar e a rechecagem</h3></header>
-      <div class="quem"><span class="tag ia">O agente</span><p>Publica a página e, de hora em hora, confere tudo de novo. O INEMA pode desligar ou religar cada página.</p></div>
+      <div class="quem"><span class="tag ia">O agente</span><p>Publica a página e, de hora em hora, confere tudo de novo. O ARCKHÉ AI pode desligar ou religar cada página.</p></div>
       <div class="quem"><span class="tag">O parceiro</span><p>Deixa o sinal no site enquanto quiser estar na Rede. Se ele sumir e não for corrigido, a página sai do ar.</p></div>
       <p class="porque"><span>Por quê</span>Site muda de dono, de ramo ou é invadido. A rechecagem impede a Rede de apontar para o que não é mais verdade.</p>
     </article>
@@ -562,7 +563,7 @@
         <p class="bom">Para a Rede nunca apontar para quem não é quem diz.</p>
         <p>O parceiro prova que o site é dele com um sinal combinado. Endereço grátis não serve, porque qualquer um cria um com o nome que quiser. Depois, de tempos em tempos, tudo é conferido de novo, e cada site é aberto à mão.</p>
         <p class="analogia"><b>Como no dia a dia:</b> o cartório que confere a assinatura antes do reconhecimento de firma, e o síndico que, de vez em quando, confere se quem mora no apartamento ainda é o mesmo.</p>
-        <p class="origem">O conferidor está no projeto, com o teste: <a href="https://github.com/inematds/rede-inema/tree/main/verificador" target="_blank" rel="noopener">pasta verificador</a>.</p>
+        <p class="origem">O conferidor está no projeto, com o teste: <a href="https://github.com/linnoff88-dev/rede-arckhe/tree/main/verificador" target="_blank" rel="noopener">pasta verificador</a>.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -583,7 +584,7 @@
         <p class="num">Regra 4</p>
         <h3>Link de volta nunca é condição</h3>
         <p class="bom">Para não virar "linka pra mim que eu linko pra você".</p>
-        <p>A página não pede link de volta, e as regras do pedido dizem isso. Se o parceiro, por vontade própria, citar o INEMA no site dele, isso ajuda a comunidade também. Mas é escolha dele, de preferência dentro de um texto dele, com o nome da marca.</p>
+        <p>A página não pede link de volta, e as regras do pedido dizem isso. Se o parceiro, por vontade própria, citar o ARCKHÉ AI no site dele, isso ajuda a comunidade também. Mas é escolha dele, de preferência dentro de um texto dele, com o nome da marca.</p>
         <p class="analogia"><b>Como no dia a dia:</b> elogiar o restaurante porque gostou, e não porque o dono prometeu elogiar o seu.</p>
         <p class="origem">Base: o Google lista "troca excessiva de links", "páginas de parceiros só para trocar links" e "exigir link em contrato" como <a href="https://developers.google.com/search/docs/essentials/spam-policies#link-spam" target="_blank" rel="noopener">link spam</a>.</p>
       </div>
@@ -592,7 +593,7 @@
 
   <div class="tabela-wrap">
   <table class="tabela">
-    <thead><tr><th></th><th>Rede INEMA</th><th>Rede de links comprados</th><th>Página de parceiros comum</th></tr></thead>
+    <thead><tr><th></th><th>Rede ARCKHÉ AI</th><th>Rede de links comprados</th><th>Página de parceiros comum</th></tr></thead>
     <tbody>
       <tr><th>Quem entra</th><td>membro aprovado pelo caso real</td><td>quem paga</td><td>qualquer parceiro</td></tr>
       <tr><th>O que a página tem</th><td>história, caso com prova, um link</td><td>texto feito para o link</td><td>logo e link</td></tr>
@@ -668,7 +669,7 @@
     <div class="bloco">
       <h3>Quando a página sai</h3>
       <p>Se a prova sumir do site e não for corrigida, a página sai do ar até nova conferência. Se o site mudar de dono ou de ramo, ou for invadido, sai na hora.</p>
-      <p>Ser membro dá o direito de pedir; a página fica pelo mérito e não sai só porque a assinatura acabou. Na revisão, o INEMA pode desligar uma página.</p>
+      <p>Ser membro dá o direito de pedir; a página fica pelo mérito e não sai só porque a assinatura acabou. Na revisão, o ARCKHÉ AI pode desligar uma página.</p>
     </div>
     <div class="bloco">
       <h3>Quando você quer sair</h3>
@@ -687,7 +688,7 @@
     <div class="bloco">
       <h3>Você precisa de</h3>
       <ul class="lista sim">
-        <li><div><strong>Ser membro com cadastro em dia.</strong><span>É o que dá o direito de pedir pelo menu Rede do INEMA.PRO; a entrada é pelo mérito do caso.</span></div></li>
+        <li><div><strong>Ser membro com cadastro em dia.</strong><span>É o que dá o direito de pedir pelo menu Rede do ARCKHÉ AI.PRO; a entrada é pelo mérito do caso.</span></div></li>
         <li><div><strong>Um site com endereço próprio.</strong><span>Do tipo suaempresa.com.br, em https.</span></div></li>
         <li><div><strong>Um caso real de IA no seu trabalho.</strong><span>Com um número, se tiver, e a prova.</span></div></li>
         <li><div><strong>Alguém que mexa no site por 2 minutos.</strong><span>Para deixar a prova lá.</span></div></li>
@@ -698,7 +699,7 @@
       <ul class="lista">
         <li><div><strong>Primeiro lugar no Google.</strong><span>É uma citação boa a mais, não um botão de ranking.</span></div></li>
         <li><div><strong>Que as IAs vão citar você.</strong><span>Elas leem fontes confiáveis; a página é uma delas, sem garantia.</span></div></li>
-        <li><div><strong>Contrato, emprego ou parceria comercial.</strong><span>Não cria vínculo nenhum com o INEMA.</span></div></li>
+        <li><div><strong>Contrato, emprego ou parceria comercial.</strong><span>Não cria vínculo nenhum com o ARCKHÉ AI.</span></div></li>
         <li><div><strong>Página para sempre.</strong><span>Ela fica enquanto o site e o caso forem verdade.</span></div></li>
       </ul>
     </div>
@@ -711,7 +712,7 @@
   <h2>Como vamos implementar: testes em dezembro, recursos em janeiro</h2>
   <p class="sub">A página da Rede já está no ar, vazia, em português, inglês e espanhol. Ela só entra no Google quando tiver o primeiro parceiro.</p>
   <div class="cal">
-    <div class="bloco"><p class="mes">Dezembro de 2026</p><h3>Fase de teste</h3><p class="mut">Os primeiros pedidos chegam pelo INEMA.PRO e passam pelo agente, um a um. Cada página passa pelos 6 passos e entra no ar quando o parceiro aprova o texto. O processo é ajustado com o que aparecer.</p></div>
+    <div class="bloco"><p class="mes">Dezembro de 2026</p><h3>Fase de teste</h3><p class="mut">Os primeiros pedidos chegam pelo ARCKHÉ AI.PRO e passam pelo agente, um a um. Cada página passa pelos 6 passos e entra no ar quando o parceiro aprova o texto. O processo é ajustado com o que aparecer.</p></div>
     <div class="bloco"><p class="mes">Janeiro de 2027</p><h3>A Rede ganha recursos</h3><p class="mut">Com as primeiras páginas no ar, a Rede ganha recursos para os parceiros. Eles ficam nos espaços da comunidade, separados da página pública, que só apresenta as pessoas.</p></div>
   </div>
 </div></section>
@@ -731,13 +732,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/rede-inema (o README e as pastas modelos e verificador). Depois me pergunte se eu quero (a) entrar numa rede de parceiros como a Rede INEMA ou (b) montar uma rede assim na minha comunidade ou no meu site. Para (a): olhe o meu site, me diga se ele tem endereço próprio, qual das três provas de posse é mais fácil para mim e como contar o meu caso de IA com prova. Para (b): me diga, em linguagem simples, quais passos e regras eu preciso, quais riscos da lista valem para mim e adapte o texto do convite ao nome da minha comunidade. Não instale, não publique e não mude nada antes do meu sim. Com o meu sim: rode o teste do verificador e confira o meu site com ele.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/rede-arckhe (o README e as pastas modelos e verificador). Depois me pergunte se eu quero (a) entrar numa rede de parceiros como a Rede ARCKHÉ AI ou (b) montar uma rede assim na minha comunidade ou no meu site. Para (a): olhe o meu site, me diga se ele tem endereço próprio, qual das três provas de posse é mais fácil para mim e como contar o meu caso de IA com prova. Para (b): me diga, em linguagem simples, quais passos e regras eu preciso, quais riscos da lista valem para mim e adapte o texto do convite ao nome da minha comunidade. Não instale, não publique e não mude nada antes do meu sim. Com o meu sim: rode o teste do verificador e confira o meu site com ele.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer só ver como fica?</h3><p class="mut">A <a href="https://inema.club/parceiros/" target="_blank" rel="noopener">página da Rede INEMA</a> já está no ar. Os primeiros parceiros entram em dezembro.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com o texto do convite, a lista de riscos, o modelo da página e o conferidor. <a href="https://github.com/inematds/rede-inema/archive/refs/heads/main.zip">Baixe o ZIP</a> ou veja o <a href="https://github.com/inematds/rede-inema" target="_blank" rel="noopener">repositório</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Como rodar o conferidor, o teste dele e os passos com cada comando estão no <a href="https://github.com/inematds/rede-inema#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Quer só ver como fica?</h3><p class="mut">A <a href="https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/" target="_blank" rel="noopener">página da Rede ARCKHÉ AI</a> já está no ar. Os primeiros parceiros entram em dezembro.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com o texto do convite, a lista de riscos, o modelo da página e o conferidor. <a href="https://github.com/linnoff88-dev/rede-arckhe/archive/refs/heads/main.zip">Baixe o ZIP</a> ou veja o <a href="https://github.com/linnoff88-dev/rede-arckhe" target="_blank" rel="noopener">repositório</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Como rodar o conferidor, o teste dele e os passos com cada comando estão no <a href="https://github.com/linnoff88-dev/rede-arckhe#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -746,7 +747,7 @@
   <p class="kicker">Vídeos</p>
   <h2>Entenda a Rede em poucos minutos</h2>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
-  <p class="marca-video">O vídeo explicativo da Rede INEMA está sendo feito e entra aqui assim que for publicado.</p>
+  <p class="marca-video">O vídeo explicativo da Rede ARCKHÉ AI está sendo feito e entra aqui assim que for publicado.</p>
 </div></section>
 
 <!-- ========== MEDIDO ========== -->
@@ -767,8 +768,8 @@
   <h2>Perguntas antes de entrar</h2>
   <div class="faq">
     <details><summary>Quanto custa?</summary><p>Nada. Ninguém paga pela página, e ela não é contrato nem parceria comercial.</p></details>
-    <details><summary>Posso pedir para entrar?</summary><p>Sim, se você é membro com cadastro em dia: pelo menu Rede do INEMA.PRO. O agente responde em até uma hora; se o pedido não entrar, ele diz a causa e como melhorar.</p></details>
-    <details><summary>Preciso pôr um link para o INEMA no meu site?</summary><p>Não. Se quiser citar a comunidade por vontade própria, ótimo, mas nunca é condição.</p></details>
+    <details><summary>Posso pedir para entrar?</summary><p>Sim, se você é membro com cadastro em dia: pelo menu Rede do ARCKHÉ AI.PRO. O agente responde em até uma hora; se o pedido não entrar, ele diz a causa e como melhorar.</p></details>
+    <details><summary>Preciso pôr um link para o ARCKHÉ AI no meu site?</summary><p>Não. Se quiser citar a comunidade por vontade própria, ótimo, mas nunca é condição.</p></details>
     <details><summary>Isso me põe em primeiro no Google?</summary><p>Não há como prometer isso. A página é uma citação boa, num site com conteúdo de verdade, e uma menção da sua marca que as IAs podem ler. Ajuda, junto com o resto do seu trabalho.</p></details>
     <details><summary>Posso fazer uma rede assim na minha comunidade?</summary><p>Pode. O texto do convite, a lista de riscos, o modelo da página e o conferidor estão neste projeto, grátis. Troque o nome da comunidade e siga as quatro regras.</p></details>
     <details><summary>E se eu quiser sair?</summary><p>É só pedir. A página sai no mesmo dia.</p></details>
@@ -778,7 +779,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: qual caso de IA no seu trabalho daria uma boa página na Rede?</h2>
-  <p>Venha contar e ver outros projetos grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros projetos grátis no <a href="https://linnoff88-dev.github.io/arckhe-rede-inema" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-rede-inema</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -786,16 +787,16 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Rede INEMA · projeto do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/rede-inema" target="_blank" rel="noopener">GitHub</a>
+    <span>Rede ARCKHÉ AI · projeto do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-rede-inema" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/rede-arckhe" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
 
 <script>
 (function(){
-  var K='rede-inema-theme', b=document.body, t=document.getElementById('tema');
+  var K='rede-arckhe-theme', b=document.body, t=document.getElementById('tema');
   function rot(){ t.textContent = b.classList.contains('light') ? 'Tema escuro' : 'Tema claro'; }
   try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
   rot();

@@ -1,6 +1,6 @@
 # Como é a página de cada parceiro
 
-Endereço: `seusite/parceiros/<slug>/` (no INEMA: `inema.club/parceiros/<slug>/`, `/en/partners/<slug>/`, `/es/aliados/<slug>/`).
+Endereço: `seusite/parceiros/<slug>/` (no ARCKHÉ AI: `https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/<slug>/`, `/en/partners/<slug>/`, `/es/aliados/<slug>/`).
 
 ## O que a página tem, nesta ordem
 
