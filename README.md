@@ -1,16 +1,16 @@
 # 🤝 Rede ARCKHÉ AI — sua empresa citada do jeito certo
 
-[![Rede ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/)
+[![Rede ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rede/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? A Rede ARCKHÉ AI é a página de parceiros do [https://linnoff88-dev.github.io/arckhe-rede-inema](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/): membros da comunidade pedem pelo ARCKHÉ AI.PRO e, aprovados pelo mérito do caso, ganham uma página com a própria história, um caso real de IA e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links. Este projeto mostra como a Rede vai funcionar e traz o texto do convite, a lista de riscos, o modelo da página e o conferidor de sites, para qualquer comunidade fazer igual.
+Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? A Rede ARCKHÉ AI é a página de parceiros do [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): membros da comunidade pedem pelo ARCKHÉ AI.PRO e, aprovados pelo mérito do caso, ganham uma página com a própria história, um caso real de IA e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links. Este projeto mostra como a Rede vai funcionar e traz o texto do convite, a lista de riscos, o modelo da página e o conferidor de sites, para qualquer comunidade fazer igual.
 
 ## 📖 Guia
 
-Guia completo (o que é, as 4 regras, como vamos implementar): **https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/**
+Guia completo (o que é, as 4 regras, como vamos implementar): **https://linnoff88-dev.github.io/arckhe-rede/**
 
 ## Para começar, cole este pedido na sua IA
 
@@ -38,7 +38,7 @@ No ARCKHÉ AI, membros com cadastro em dia pedem pelo menu Rede do ARCKHÉ AI.PR
 - **Dezembro de 2026:** fase de teste, com os primeiros pedidos pelo menu Rede do ARCKHÉ AI.PRO, avaliados um a um.
 - **Janeiro de 2027:** a Rede ganha recursos para os parceiros.
 
-A página [https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/) já está no ar em português, inglês e espanhol, fora do Google até o primeiro parceiro entrar.
+A página [https://linnoff88-dev.github.io/arckhe-rede/parceiros](https://linnoff88-dev.github.io/arckhe-rede/) já está no ar em português, inglês e espanhol, fora do Google até o primeiro parceiro entrar.
 
 ---
 
@@ -99,4 +99,4 @@ Os 8 casos: site atrás de antibot com o arquivo certo (ok, com aviso); endereç
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede-inema) · grátis, direto na internet.
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede) · grátis, direto na internet.

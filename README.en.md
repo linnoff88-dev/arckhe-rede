@@ -1,16 +1,16 @@
 # 🤝 ARCKHÉ AI Network — your company mentioned the right way
 
-[![ARCKHÉ AI Network](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/en/)
+[![ARCKHÉ AI Network](https://linnoff88-dev.github.io/arckhe-rede/guia/)](https://linnoff88-dev.github.io/arckhe-rede/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-Do you already use AI at work and want Google and the AIs to know about it? The ARCKHÉ AI Network is the partner page of [https://linnoff88-dev.github.io/arckhe-rede-inema](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/): community members apply through ARCKHÉ AI.PRO and, once approved on the merit of their case, get a page with their own story, a real AI case and the link to their site. It is a mention made in a way Google's rules accept: on merit, with no payment and no link exchange. This project shows how the Network will work and provides the invitation text, the list of risks, the page template and the site checker, so that any community can do the same.
+Do you already use AI at work and want Google and the AIs to know about it? The ARCKHÉ AI Network is the partner page of [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): community members apply through ARCKHÉ AI.PRO and, once approved on the merit of their case, get a page with their own story, a real AI case and the link to their site. It is a mention made in a way Google's rules accept: on merit, with no payment and no link exchange. This project shows how the Network will work and provides the invitation text, the list of risks, the page template and the site checker, so that any community can do the same.
 
 ## 📖 Guide
 
-Full guide (what it is, the 4 rules, how we are going to implement it): **https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/en/**
+Full guide (what it is, the 4 rules, how we are going to implement it): **https://linnoff88-dev.github.io/arckhe-rede/**
 
 ## To get started, paste this request into your AI
 
@@ -38,7 +38,7 @@ At ARCKHÉ AI, members whose registration is up to date apply through the Rede (
 - **December 2026:** test phase, with the first applications through the Rede menu of ARCKHÉ AI.PRO, assessed one by one.
 - **January 2027:** the Network gains features for partners.
 
-The page [https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/) is already live in Portuguese, English and Spanish, kept out of Google until the first partner joins.
+The page [https://linnoff88-dev.github.io/arckhe-rede/parceiros](https://linnoff88-dev.github.io/arckhe-rede/) is already live in Portuguese, English and Spanish, kept out of Google until the first partner joins.
 
 ---
 
@@ -99,4 +99,4 @@ The 8 cases: site behind anti-bot with the correct file (ok, with a warning); fr
 
 ---
 
-Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede-inema) · free, right on the web.
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede) · free, right on the web.

@@ -4,7 +4,7 @@ Troque `<nome>`, `<data>` e `<slug>` antes de mandar. O `<slug>` é o nome curto
 
 ---
 
-> Oi, <nome>! Quero te convidar para a **Rede ARCKHÉ AI**: a página do https://linnoff88-dev.github.io/arckhe-rede-inema que apresenta gente da comunidade que já põe a IA para trabalhar. Você ganha uma página só sua, com a sua história e o link do seu site. **É grátis** e não precisa pôr link para o ARCKHÉ AI.
+> Oi, <nome>! Quero te convidar para a **Rede ARCKHÉ AI**: a página do https://linnoff88-dev.github.io/arckhe-rede que apresenta gente da comunidade que já põe a IA para trabalhar. Você ganha uma página só sua, com a sua história e o link do seu site. **É grátis** e não precisa pôr link para o ARCKHÉ AI.
 >
 > Para entrar, me responde até <data> com:
 > 1. Seu nome e o nome da empresa
@@ -28,8 +28,8 @@ Troque `<nome>`, `<data>` e `<slug>` antes de mandar. O `<slug>` é o nome curto
 >
 > A Rede é coisa de membro: não tem custo, não é contrato nem parceria comercial e não cria vínculo de trabalho com o ARCKHÉ AI. Se você deixar de ser membro, a página pode sair na revisão seguinte.
 >
-> Antes de publicar, eu te mando o texto para você aprovar. A página fica pública no https://linnoff88-dev.github.io/arckhe-rede-inema e você pode pedir para tirar quando quiser.
+> Antes de publicar, eu te mando o texto para você aprovar. A página fica pública no https://linnoff88-dev.github.io/arckhe-rede e você pode pedir para tirar quando quiser.
 
 ---
 
-**Para usar em outra comunidade:** troque "Rede ARCKHÉ AI", "https://linnoff88-dev.github.io/arckhe-rede-inema" e "ARCKHÉ AI" pelo nome da sua, e `arckhe-parceiro` pela sua marca (o verificador aceita `--marca <nome>`).
+**Para usar em outra comunidade:** troque "Rede ARCKHÉ AI", "https://linnoff88-dev.github.io/arckhe-rede" e "ARCKHÉ AI" pelo nome da sua, e `arckhe-parceiro` pela sua marca (o verificador aceita `--marca <nome>`).

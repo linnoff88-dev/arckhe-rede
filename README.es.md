@@ -1,16 +1,16 @@
 # 🤝 Red ARCKHÉ AI — tu empresa citada como corresponde
 
-[![Red ARCKHÉ AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/es/)
+[![Red ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede/guia/)](https://linnoff88-dev.github.io/arckhe-rede/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red ARCKHÉ AI es la página de aliados de [https://linnoff88-dev.github.io/arckhe-rede-inema](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/): los miembros de la comunidad la solicitan a través de ARCKHÉ AI.PRO y, una vez aprobados por el mérito del caso, obtienen una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una mención hecha de la forma que aceptan las reglas de Google: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red e incluye el texto de la invitación, la lista de riesgos, el modelo de la página y el verificador de sitios, para que cualquier comunidad pueda hacer lo mismo.
+¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red ARCKHÉ AI es la página de aliados de [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): los miembros de la comunidad la solicitan a través de ARCKHÉ AI.PRO y, una vez aprobados por el mérito del caso, obtienen una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una mención hecha de la forma que aceptan las reglas de Google: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red e incluye el texto de la invitación, la lista de riesgos, el modelo de la página y el verificador de sitios, para que cualquier comunidad pueda hacer lo mismo.
 
 ## 📖 Guía
 
-Guía completa (qué es, las 4 reglas, cómo la vamos a implementar): **https://linnoff88-dev.github.io/arckhe-rede-arckhe/rede-arckhe/guia/es/**
+Guía completa (qué es, las 4 reglas, cómo la vamos a implementar): **https://linnoff88-dev.github.io/arckhe-rede/**
 
 ## Para empezar, pega este pedido en tu IA
 
@@ -38,7 +38,7 @@ En ARCKHÉ AI, los miembros con el registro al día hacen la solicitud desde el 
 - **Diciembre de 2026:** fase de prueba, con las primeras solicitudes desde el menú Rede de ARCKHÉ AI.PRO, evaluadas una por una.
 - **Enero de 2027:** la Red incorpora recursos para los aliados.
 
-La página [https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros](https://linnoff88-dev.github.io/arckhe-rede-inema/parceiros/) ya está en línea en portugués, inglés y español, fuera de Google hasta que entre el primer aliado.
+La página [https://linnoff88-dev.github.io/arckhe-rede/parceiros](https://linnoff88-dev.github.io/arckhe-rede/) ya está en línea en portugués, inglés y español, fuera de Google hasta que entre el primer aliado.
 
 ---
 
@@ -99,4 +99,4 @@ Los 8 casos: sitio detrás de un antibot con el archivo correcto (ok, con advert
 
 ---
 
-Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede-inema) · gratis, directo en internet.
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-rede) · gratis, directo en internet.
