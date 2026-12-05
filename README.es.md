@@ -6,7 +6,7 @@
 
 ## Qué es
 
-¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red ARCKHÉ AI es la página de aliados de [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): los miembros de la comunidad la solicitan a través de ARCKHÉ AI.PRO y, una vez aprobados por el mérito del caso, obtienen una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una mención hecha de la forma que aceptan las reglas de Google: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red e incluye el texto de la invitación, la lista de riesgos, el modelo de la página y el verificador de sitios, para que cualquier comunidad pueda hacer lo mismo.
+¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red ARCKHÉ AI es la página de aliados de [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): los miembros de la comunidad la solicitan a través de ARCKHÉ AI y, una vez aprobados por el mérito del caso, obtienen una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una mención hecha de la forma que aceptan las reglas de Google: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red e incluye el texto de la invitación, la lista de riesgos, el modelo de la página y el verificador de sitios, para que cualquier comunidad pueda hacer lo mismo.
 
 ## 📖 Guía
 
@@ -31,11 +31,11 @@ Base: [políticas de spam de Google](https://developers.google.com/search/docs/e
 
 ## En ARCKHÉ AI, el proceso es automático
 
-En ARCKHÉ AI, los miembros con el registro al día hacen la solicitud desde el menú Rede de ARCKHÉ AI.PRO. Un agente se ejecuta cada hora: verifica el registro, el sitio y la prueba de propiedad, evalúa el caso por su mérito, cuando lo rechaza explica la causa y cómo mejorar, escribe el texto de la página y, después de que el miembro aprueba el texto, la publica. Ser miembro solo da derecho a solicitarla; la página se mantiene por mérito y no se retira solo porque terminó la suscripción.
+En ARCKHÉ AI, los miembros con el registro al día hacen la solicitud desde el menú Rede de ARCKHÉ AI. Un agente se ejecuta cada hora: verifica el registro, el sitio y la prueba de propiedad, evalúa el caso por su mérito, cuando lo rechaza explica la causa y cómo mejorar, escribe el texto de la página y, después de que el miembro aprueba el texto, la publica. Ser miembro solo da derecho a solicitarla; la página se mantiene por mérito y no se retira solo porque terminó la suscripción.
 
 ## Calendario
 
-- **Diciembre de 2026:** fase de prueba, con las primeras solicitudes desde el menú Rede de ARCKHÉ AI.PRO, evaluadas una por una.
+- **Diciembre de 2026:** fase de prueba, con las primeras solicitudes desde el menú Rede de ARCKHÉ AI, evaluadas una por una.
 - **Enero de 2027:** la Red incorpora recursos para los aliados.
 
 La página [https://linnoff88-dev.github.io/arckhe-rede/parceiros](https://linnoff88-dev.github.io/arckhe-rede/) ya está en línea en portugués, inglés y español, fuera de Google hasta que entre el primer aliado.
@@ -88,7 +88,7 @@ Los 8 casos: sitio detrás de un antibot con el archivo correcto (ok, con advert
 
 | # | Passo | Quem faz | Como |
 |---|---|---|---|
-| 1 | Solicitud desde el menú Rede de ARCKHÉ AI.PRO (en ARCKHÉ AI) o invitación (otra comunidad: `modelos/convite.md`) | 🧠 el miembro | el código (slug) sale al instante |
+| 1 | Solicitud desde el menú Rede de ARCKHÉ AI (en ARCKHÉ AI) o invitación (otra comunidad: `modelos/convite.md`) | 🧠 el miembro | el código (slug) sale al instante |
 | 2 | Ficha + caso real con pruebas | 🧠 el aliado | en la propia solicitud |
 | 3 | Prueba de propiedad en el sitio | 🧠 el aliado | archivo, DNS o meta |
 | 4 | Verificación | ⚙️ verificador + 🧠 ojo humano | `node verificador/verifica-parceiro.mjs <slug> <site>`; revisar a mano nombre de la empresa, sector, contenido |

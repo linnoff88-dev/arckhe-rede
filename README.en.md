@@ -6,7 +6,7 @@
 
 ## What it is
 
-Do you already use AI at work and want Google and the AIs to know about it? The ARCKHÉ AI Network is the partner page of [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): community members apply through ARCKHÉ AI.PRO and, once approved on the merit of their case, get a page with their own story, a real AI case and the link to their site. It is a mention made in a way Google's rules accept: on merit, with no payment and no link exchange. This project shows how the Network will work and provides the invitation text, the list of risks, the page template and the site checker, so that any community can do the same.
+Do you already use AI at work and want Google and the AIs to know about it? The ARCKHÉ AI Network is the partner page of [https://linnoff88-dev.github.io/arckhe-rede](https://linnoff88-dev.github.io/arckhe-rede/): community members apply through ARCKHÉ AI and, once approved on the merit of their case, get a page with their own story, a real AI case and the link to their site. It is a mention made in a way Google's rules accept: on merit, with no payment and no link exchange. This project shows how the Network will work and provides the invitation text, the list of risks, the page template and the site checker, so that any community can do the same.
 
 ## 📖 Guide
 
@@ -31,11 +31,11 @@ Basis: [Google's spam policies](https://developers.google.com/search/docs/essent
 
 ## At ARCKHÉ AI, the process is automatic
 
-At ARCKHÉ AI, members whose registration is up to date apply through the Rede (Network) menu of ARCKHÉ AI.PRO. An agent runs every hour: it checks the registration, the site and the proof of ownership, assesses the case on its merit, replies with the reason and how to improve when it declines, writes the page text and, after the member approves the text, publishes it. Being a member only gives you the right to apply; the page stays on merit and is not removed just because the subscription has ended.
+At ARCKHÉ AI, members whose registration is up to date apply through the Rede (Network) menu of ARCKHÉ AI. An agent runs every hour: it checks the registration, the site and the proof of ownership, assesses the case on its merit, replies with the reason and how to improve when it declines, writes the page text and, after the member approves the text, publishes it. Being a member only gives you the right to apply; the page stays on merit and is not removed just because the subscription has ended.
 
 ## Schedule
 
-- **December 2026:** test phase, with the first applications through the Rede menu of ARCKHÉ AI.PRO, assessed one by one.
+- **December 2026:** test phase, with the first applications through the Rede menu of ARCKHÉ AI, assessed one by one.
 - **January 2027:** the Network gains features for partners.
 
 The page [https://linnoff88-dev.github.io/arckhe-rede/parceiros](https://linnoff88-dev.github.io/arckhe-rede/) is already live in Portuguese, English and Spanish, kept out of Google until the first partner joins.
@@ -88,7 +88,7 @@ The 8 cases: site behind anti-bot with the correct file (ok, with a warning); fr
 
 | # | Step | Who does it | How |
 |---|---|---|---|
-| 1 | Application through the Rede menu of ARCKHÉ AI.PRO (at ARCKHÉ AI) or invitation (another community: `modelos/convite.md`) | 🧠 the member | the code (slug) is issued right away |
+| 1 | Application through the Rede menu of ARCKHÉ AI (at ARCKHÉ AI) or invitation (another community: `modelos/convite.md`) | 🧠 the member | the code (slug) is issued right away |
 | 2 | Form + real case with evidence | 🧠 the partner | in the application itself |
 | 3 | Proof of ownership on the site | 🧠 the partner | file, DNS or meta tag |
 | 4 | Verification | ⚙️ checker + 🧠 human eye | `node verificador/verifica-parceiro.mjs <slug> <site>`; check the company name, industry and content by hand |
