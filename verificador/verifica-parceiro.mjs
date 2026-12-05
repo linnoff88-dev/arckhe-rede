@@ -3,7 +3,7 @@
 //
 //   node verificador/verifica-parceiro.mjs <slug> <https://site/>        → um candidato novo
 //   node verificador/verifica-parceiro.mjs --lista parceiros.json         → todos ([{ "slug": "...", "site": "..." }])
-//   opção --marca <nome>  (padrão: inema-parceiro) muda o nome do arquivo, do registro DNS e da meta
+//   opção --marca <nome>  (padrão: arckhe-parceiro) muda o nome do arquivo, do registro DNS e da meta
 //
 // Passa quando o site é domínio próprio (não subdomínio de hospedagem grátis) e tem UMA prova de posse:
 //   1) arquivo /<marca>.txt só com o <slug> (texto puro, no mesmo domínio), OU
@@ -35,7 +35,7 @@ async function get(fetchFn, url) {
 }
 
 /** Confere um parceiro. fetchFn e resolveTxt podem ser trocados no teste. */
-export async function confere({ slug, site }, { marca = 'inema-parceiro', fetchFn = fetch, resolveTxt = resolveTxtReal } = {}) {
+export async function confere({ slug, site }, { marca = 'arckhe-parceiro', fetchFn = fetch, resolveTxt = resolveTxtReal } = {}) {
   const falhas = []
   const avisos = []
   const provas = []
@@ -82,7 +82,7 @@ export function linha(r) {
 }
 
 async function main(argv) {
-  let marca = 'inema-parceiro'
+  let marca = 'arckhe-parceiro'
   let lista = null
   const resto = []
   for (let i = 0; i < argv.length; i++) {
@@ -94,7 +94,7 @@ async function main(argv) {
   if (lista) alvos = JSON.parse(readFileSync(lista, 'utf8'))
   else if (resto.length === 2) alvos = [{ slug: resto[0], site: resto[1] }]
   else {
-    console.error('uso: verifica-parceiro.mjs <slug> <https://site/>  |  --lista parceiros.json  [--marca inema-parceiro]')
+    console.error('uso: verifica-parceiro.mjs <slug> <https://site/>  |  --lista parceiros.json  [--marca arckhe-parceiro]')
     return 2
   }
   if (!Array.isArray(alvos) || alvos.length === 0) { console.log('Nenhum parceiro na lista.'); return 0 }
